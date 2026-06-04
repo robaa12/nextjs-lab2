@@ -1,0 +1,183 @@
+// Seed data for the products API. Shape matches the dummyjson.com product schema.
+const products = [
+  {
+    id: 1,
+    title: "Essence Mascara Lash Princess",
+    description:
+      "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+    category: "beauty",
+    price: 9.99,
+    discountPercentage: 10.48,
+    rating: 2.56,
+    stock: 99,
+    tags: ["beauty", "mascara"],
+    brand: "Essence",
+    sku: "BEA-ESS-ESS-001",
+    weight: 4,
+    dimensions: { width: 15.14, height: 13.08, depth: 22.99 },
+    warrantyInformation: "1 week warranty",
+    shippingInformation: "Ships in 3-5 business days",
+    availabilityStatus: "In Stock",
+    reviews: [
+      {
+        rating: 3,
+        comment: "Would not recommend!",
+        date: "2025-04-30T09:41:02.053Z",
+        reviewerName: "Eleanor Collins",
+        reviewerEmail: "eleanor.collins@x.dummyjson.com",
+      },
+      {
+        rating: 4,
+        comment: "Very satisfied!",
+        date: "2025-04-30T09:41:02.053Z",
+        reviewerName: "Lucas Gordon",
+        reviewerEmail: "lucas.gordon@x.dummyjson.com",
+      },
+      {
+        rating: 5,
+        comment: "Highly impressed!",
+        date: "2025-04-30T09:41:02.053Z",
+        reviewerName: "Eleanor Collins",
+        reviewerEmail: "eleanor.collins@x.dummyjson.com",
+      },
+    ],
+    returnPolicy: "No return policy",
+    minimumOrderQuantity: 48,
+    meta: {
+      createdAt: "2025-04-30T09:41:02.053Z",
+      updatedAt: "2025-04-30T09:41:02.053Z",
+      barcode: "5784719087687",
+      qrCode: "https://cdn.dummyjson.com/public/qr-code.png",
+    },
+    images: [
+      "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp",
+    ],
+    thumbnail:
+      "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+  },
+  {
+    id: 2,
+    title: "Eyeshadow Palette with Mirror",
+    description:
+      "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+    category: "beauty",
+    price: 19.99,
+    discountPercentage: 18.19,
+    rating: 2.86,
+    stock: 34,
+    tags: ["beauty", "eyeshadow"],
+    brand: "Glamour Beauty",
+    sku: "BEA-GLA-EYE-002",
+    weight: 9,
+    dimensions: { width: 9.26, height: 22.47, depth: 27.67 },
+    warrantyInformation: "1 year warranty",
+    shippingInformation: "Ships in 2 weeks",
+    availabilityStatus: "In Stock",
+    reviews: [
+      {
+        rating: 4,
+        comment: "Very satisfied!",
+        date: "2025-04-30T09:41:02.054Z",
+        reviewerName: "Savannah Gomez",
+        reviewerEmail: "savannah.gomez@x.dummyjson.com",
+      },
+    ],
+    returnPolicy: "7 days return policy",
+    minimumOrderQuantity: 20,
+    meta: {
+      createdAt: "2025-04-30T09:41:02.054Z",
+      updatedAt: "2025-04-30T09:41:02.054Z",
+      barcode: "9170275171413",
+      qrCode: "https://cdn.dummyjson.com/public/qr-code.png",
+    },
+    images: [
+      "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp",
+    ],
+    thumbnail:
+      "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+  },
+  {
+    id: 3,
+    title: "Powder Canister",
+    description:
+      "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+    category: "beauty",
+    price: 14.99,
+    discountPercentage: 9.84,
+    rating: 4.64,
+    stock: 89,
+    tags: ["beauty", "face powder"],
+    brand: "Velvet Touch",
+    sku: "BEA-VEL-POW-003",
+    weight: 8,
+    dimensions: { width: 8.07, height: 6.62, depth: 9.18 },
+    warrantyInformation: "2 year warranty",
+    shippingInformation: "Ships in 1-2 business days",
+    availabilityStatus: "In Stock",
+    reviews: [
+      {
+        rating: 5,
+        comment: "Great product!",
+        date: "2025-04-30T09:41:02.054Z",
+        reviewerName: "Liam Garcia",
+        reviewerEmail: "liam.garcia@x.dummyjson.com",
+      },
+    ],
+    returnPolicy: "30 days return policy",
+    minimumOrderQuantity: 25,
+    meta: {
+      createdAt: "2025-04-30T09:41:02.054Z",
+      updatedAt: "2025-04-30T09:41:02.054Z",
+      barcode: "8418883906837",
+      qrCode: "https://cdn.dummyjson.com/public/qr-code.png",
+    },
+    images: [
+      "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp",
+    ],
+    thumbnail:
+      "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp",
+  },
+  {
+    id: 4,
+    title: "Red Lipstick",
+    description:
+      "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+    category: "beauty",
+    price: 12.99,
+    discountPercentage: 12.16,
+    rating: 4.36,
+    stock: 91,
+    tags: ["beauty", "lipstick"],
+    brand: "Chic Cosmetics",
+    sku: "BEA-CHI-RED-004",
+    weight: 7,
+    dimensions: { width: 7.46, height: 24.85, depth: 19.57 },
+    warrantyInformation: "Lifetime warranty",
+    shippingInformation: "Ships overnight",
+    availabilityStatus: "In Stock",
+    reviews: [
+      {
+        rating: 5,
+        comment: "Highly impressed!",
+        date: "2025-04-30T09:41:02.054Z",
+        reviewerName: "Ava Harris",
+        reviewerEmail: "ava.harris@x.dummyjson.com",
+      },
+    ],
+    returnPolicy: "14 days return policy",
+    minimumOrderQuantity: 48,
+    meta: {
+      createdAt: "2025-04-30T09:41:02.054Z",
+      updatedAt: "2025-04-30T09:41:02.054Z",
+      barcode: "9436621766872",
+      qrCode: "https://cdn.dummyjson.com/public/qr-code.png",
+    },
+    images: [
+      "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp",
+    ],
+    thumbnail:
+      "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp",
+  },
+];
+
+export default products;
